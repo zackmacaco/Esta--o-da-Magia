@@ -14,9 +14,11 @@ A prévia pode ser construída sem estes dados. Não preencher lacunas com supos
 
 **Não bloqueia a demonstração:** preços, pacotes e horário não precisam aparecer na prévia. O CTA direciona as dúvidas ao WhatsApp.
 
+- [x] Permitir que rastreadores leiam as metatags de compartilhamento via robots.txt, mantendo noindex, nofollow na página.
+
 ## Antes de publicar
 - [ ] Confirmar autorização para uso público da foto de decoração publicada pelo buffet que aparece na prévia local.
 - [ ] Receber fotografias próprias do salão e dos brinquedos; as cenas ilustradas da página não representam reproduções fiéis do espaço.
 - [ ] Informar domínio confirmado para canonical, `og:url`, `og:image` absoluto, sitemap e liberação do `robots.txt`.
-- [ ] Converter `assets/og-image.svg` para PNG/JPG horizontal 1200 × 630 e atualizar `og:image` com URL pública antes de compartilhar o endereço do site.
+- [x] Criar banner social 1200 × 630 em assets/og-image.jpg e configurar og:image, og:url e Twitter Card com URLs HTTPS absolutas.
 - [ ] Remover `noindex, nofollow` do HTML e alterar `robots.txt` somente quando o site estiver aprovado para publicação.

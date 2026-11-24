@@ -1,0 +1,12 @@
+# Informações internas e relatórios que nunca devem ser servidos no site
+BRIEFING.md
+ASSETS.md
+PENDENTE.md
+.a11y-history/
+.agents/
+.aws/
+.codex/
+.github/
+.vscode/
+.social-preview-build.html
+assets/og-image-preview.png
