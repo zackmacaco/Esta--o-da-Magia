@@ -1,0 +1,65 @@
+{
+  "skill": "contrast-master",
+  "scope": [
+    "Clientes/Estação da Magia/BRIEFING.md",
+    "Clientes/Estação da Magia/ASSETS.md",
+    "Proposed page color palette"
+  ],
+  "findings": [
+    {
+      "rule": "CONTRAST-001",
+      "wcag": "1.4.3 AA",
+      "severity": "serious",
+      "location": "index.html proposed yellow accents",
+      "summary": "Pale-yellow text fails contrast against white and pale-sky surfaces.",
+      "fix": "Do not use #F4C84A for text or icons on white or sky; reserve yellow for non-informative ornament or use dark navy text on a yellow surface.",
+      "evidence": "Ratios are 1.59:1 on white and 1.50:1 on sky."
+    },
+    {
+      "rule": "CONTRAST-002",
+      "wcag": "1.4.11 AA",
+      "severity": "serious",
+      "location": "index.html proposed yellow graphics",
+      "summary": "Yellow boundaries or meaningful icons may disappear against light surfaces.",
+      "fix": "Do not use yellow as the sole boundary or meaningful icon on white or sky; use a contrasting blue or navy.",
+      "evidence": "Yellow/surface ratios are below 3:1."
+    },
+    {
+      "rule": "CONTRAST-003",
+      "wcag": "1.4.11 AA",
+      "severity": "serious",
+      "location": "index.html controls and focus styles",
+      "summary": "The plan does not yet specify a contrast-safe focus treatment across all surfaces.",
+      "fix": "Use a visible double-ring focus style with contrasting navy and white layers and test it on white, sky, yellow and green surfaces.",
+      "evidence": "Navy/green is 1.81:1, while white/green is 6.48:1."
+    },
+    {
+      "rule": "CONTRAST-004",
+      "wcag": "2.4.7 AA",
+      "severity": "moderate",
+      "location": "index.html :focus-visible styles",
+      "summary": "A single focus color may not remain visible across every palette surface.",
+      "fix": "Use a double-ring focus indicator with a white halo and navy outer ring; confirm visibility on CTA and light surfaces.",
+      "evidence": "Navy/green is 1.81:1 and white/green is 6.48:1."
+    },
+    {
+      "rule": "CONTRAST-005",
+      "wcag": "1.4.1 A",
+      "severity": "moderate",
+      "location": "index.html links and status",
+      "summary": "Blue may become the only way to distinguish links or states.",
+      "fix": "Underline body links and never communicate status with color alone; pair any state with text or an icon.",
+      "evidence": "No non-color state treatment was specified."
+    }
+  ],
+  "passed": [
+    "#17395F on #F2F9FF is 11.06:1.",
+    "#49627A on #FFFFFF is 6.34:1.",
+    "#1B72C9 on #FFFFFF is 4.89:1.",
+    "#176B4A with white text is 6.48:1.",
+    "#17395F on #F4C84A is 7.39:1."
+  ],
+  "notes": [
+    "The contrast checks apply to proposed colors only; final rendered values and control states need verification."
+  ]
+}

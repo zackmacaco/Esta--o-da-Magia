@@ -1,0 +1,46 @@
+{
+  "skill": "keyboard-navigator",
+  "scope": [
+    "Clientes/Estação da Magia/BRIEFING.md",
+    "Clientes/Estação da Magia/PENDENTE.md",
+    "Proposed static landing page specification"
+  ],
+  "findings": [
+    {
+      "rule": "SKIP-001",
+      "wcag": "2.4.1 A",
+      "severity": "serious",
+      "location": "index.html skip link and main",
+      "summary": "The planned skip link may be ineffective unless the main landmark is a keyboard focus target.",
+      "fix": "Make the skip link the first focusable element, target main#main-content, set tabindex=\"-1\", and reveal it visibly on focus.",
+      "evidence": "The target markup is not yet present."
+    },
+    {
+      "rule": "FOCUS-ORDER-001",
+      "wcag": "2.4.3 A",
+      "severity": "serious",
+      "location": "index.html in-page navigation targets",
+      "summary": "Fragment navigation can leave keyboard focus unclear if its section targets cannot receive focus.",
+      "fix": "Give each in-page link an existing target ID and tabindex=\"-1\" where fragment focus is needed; do not use positive tabindex values or sticky headers.",
+      "evidence": "The proposed page uses in-page anchor navigation."
+    },
+    {
+      "rule": "FOCUS-VISIBLE-001",
+      "wcag": "2.4.7 AA",
+      "severity": "serious",
+      "location": "index.html interactive elements",
+      "summary": "Links may become indistinguishable after keyboard focus if reset styles remove the outline.",
+      "fix": "Apply a visible high-contrast :focus-visible indicator to all links and buttons; never remove outlines without a replacement.",
+      "evidence": "The implementation is not yet present."
+    }
+  ],
+  "passed": [
+    "No custom menu, popover, dialog, carousel, form or scripted widget is planned.",
+    "WhatsApp and Instagram can use native links.",
+    "No keyboard trap or custom shortcut is required."
+  ],
+  "notes": [
+    "After implementation, manually test Tab, Shift+Tab, Enter, the skip link, fragment navigation and focus visibility.",
+    "Keep external links in the same tab unless opening behavior is clearly identified."
+  ]
+}

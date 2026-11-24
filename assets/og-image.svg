@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Estação da Magia Buffet</title>
+  <desc id="description">Festa infantil em Sorocaba, com salão climatizado e atrações para brincar.</desc>
+  <rect width="1200" height="630" fill="#F7FBFF"/>
+  <path d="M0 0h1200v630H0z" fill="#D7ECF8"/>
+  <path d="M0 0h748v630H0z" fill="#F7FBFF"/>
+  <path d="M0 504c182-50 386-48 594 0v126H0z" fill="#E8F3FB"/>
+  <path d="M730 420h470" stroke="#143B62" stroke-width="12" stroke-linecap="round"/>
+  <path d="M770 441v24m82-24v24m82-24v24m82-24v24m82-24v24m82-24v24" stroke="#A5684C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M824 297h168v112H824z" fill="#80C9E9" stroke="#143B62" stroke-width="10"/>
+  <path d="M846 274h120l26 23H824z" fill="#F6C944" stroke="#143B62" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M847 319h48v45h-48zm68 0h47v45h-47z" fill="#F7FBFF" stroke="#143B62" stroke-width="8"/>
+  <path d="M1010 329h120v80h-120z" fill="#FCE8EF" stroke="#143B62" stroke-width="10"/>
+  <path d="M993 364h17m120 0h27" stroke="#143B62" stroke-width="10" stroke-linecap="round"/>
+  <path d="M790 409h340" stroke="#143B62" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="850" cy="409" r="29" fill="#F7FBFF" stroke="#143B62" stroke-width="9"/>
+  <circle cx="942" cy="409" r="29" fill="#F7FBFF" stroke="#143B62" stroke-width="9"/>
+  <circle cx="1052" cy="409" r="29" fill="#F7FBFF" stroke="#143B62" stroke-width="9"/>
+  <path d="M806 409a1 1 0 1 0 0 .1m136-.1a1 1 0 1 0 0 .1m110-.1a1 1 0 1 0 0 .1" stroke="#B32452" stroke-width="12" stroke-linecap="round"/>
+  <path d="m1096 119 11 25 27 4-19 18 5 27-24-13-24 13 5-27-19-18 27-4 11-25Z" fill="#F6C944" stroke="#143B62" stroke-width="6" stroke-linejoin="round"/>
+  <text x="88" y="146" fill="#B32452" font-family="Nunito, sans-serif" font-size="26" font-weight="800">FESTA INFANTIL EM SOROCABA</text>
+  <text x="80" y="248" fill="#143B62" font-family="Fredoka, Trebuchet MS, sans-serif" font-size="76" font-weight="700">Estação da Magia</text>
+  <text x="84" y="324" fill="#143B62" font-family="Fredoka, Trebuchet MS, sans-serif" font-size="56" font-weight="600">Buffet infantil</text>
+  <text x="88" y="388" fill="#45637F" font-family="Nunito, sans-serif" font-size="29" font-weight="700">Salão climatizado e atrações para brincar.</text>
+  <rect x="84" y="440" width="280" height="64" rx="32" fill="#B32452"/>
+  <text x="116" y="483" fill="#FFFFFF" font-family="Nunito, sans-serif" font-size="25" font-weight="800">Agende uma visita</text>
+</svg>

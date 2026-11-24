@@ -1,0 +1,73 @@
+{
+  "skill": "alt-text-headings",
+  "scope": [
+    "Clientes/Estação da Magia/BRIEFING.md",
+    "Clientes/Estação da Magia/ASSETS.md",
+    "Clientes/Estação da Magia/assets/logo-original.jpg",
+    "Proposed static landing page"
+  ],
+  "findings": [
+    {
+      "rule": "A11Y-IMG-001",
+      "wcag": "1.1.1 A",
+      "severity": "serious",
+      "location": "index.html header logo",
+      "summary": "The meaningful business logo could be inaccessible or announced with an incorrect name.",
+      "fix": "Use the supplied logo with alt=\"Estação da Magia Buffet\" and intrinsic width and height; avoid a duplicate aria-label.",
+      "evidence": "The image contains the business name and visual brand elements."
+    },
+    {
+      "rule": "A11Y-SVG-001",
+      "wcag": "1.1.1 A",
+      "severity": "serious",
+      "location": "index.html decorative train-track SVG",
+      "summary": "A decorative inline SVG could create unwanted screen-reader output.",
+      "fix": "Set aria-hidden=\"true\" and focusable=\"false\" on decorative SVG; do not assign role=\"img\" or a title.",
+      "evidence": "The planned train-track illustration is ornament only."
+    },
+    {
+      "rule": "A11Y-HDG-001",
+      "wcag": "1.3.1 A",
+      "severity": "serious",
+      "location": "index.html main heading outline",
+      "summary": "A single page-specific H1 and non-skipping heading structure are required.",
+      "fix": "Use one h1 for the buffet and Sorocaba, followed by h2 section headings and h3 only for nested subsections.",
+      "evidence": "The page is not yet implemented."
+    },
+    {
+      "rule": "A11Y-LANG-001",
+      "wcag": "3.1.1 A",
+      "severity": "serious",
+      "location": "index.html html element",
+      "summary": "Without a Portuguese locale declaration, assistive technology may pronounce content incorrectly.",
+      "fix": "Set lang=\"pt-BR\" on the html element.",
+      "evidence": "The briefing specifies Brazilian Portuguese."
+    },
+    {
+      "rule": "A11Y-TITLE-001",
+      "wcag": "2.4.2 A",
+      "severity": "serious",
+      "location": "index.html head",
+      "summary": "A missing or generic title would not identify the business and service.",
+      "fix": "Set a unique title such as “Estação da Magia Buffet - Festas infantis em Sorocaba”.",
+      "evidence": "The target index.html does not exist yet."
+    },
+    {
+      "rule": "A11Y-LANDMARK-001",
+      "wcag": "1.3.1 A",
+      "severity": "serious",
+      "location": "index.html body landmarks",
+      "summary": "Missing semantic page landmarks would reduce screen-reader navigation efficiency.",
+      "fix": "Use header, nav, main, section and footer elements with a skip link and no redundant landmark roles.",
+      "evidence": "The target index.html does not exist yet."
+    }
+  ],
+  "passed": [
+    "The logo can be identified with concise business-name alt text.",
+    "No confirmed photographs, complex charts or infographics require alternatives.",
+    "The planned content supports a logical outline without artificial numbering."
+  ],
+  "notes": [
+    "Screen-reader flow and final heading text require verification after implementation."
+  ]
+}

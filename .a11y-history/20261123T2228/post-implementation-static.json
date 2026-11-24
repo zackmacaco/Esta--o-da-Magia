@@ -1,0 +1,24 @@
+{
+  "skill": "static-html-checks",
+  "scope": [
+    "Clientes/Estação da Magia/index.html",
+    "Clientes/Estação da Magia/favicon.svg",
+    "Clientes/Estação da Magia/assets/og-image.svg",
+    "Local PNG and ICO assets"
+  ],
+  "findings": [],
+  "passed": [
+    "HTML parsing confirmed one H1, ordered headings, unique IDs, valid fragment targets, and local paths for images and links.",
+    "Heading-structure checker found no skipped levels or multiple H1s.",
+    "Link-text checker found no empty or ambiguous links.",
+    "All images have alt attributes and explicit intrinsic dimensions.",
+    "Contrast checks passed for primary and secondary text, CTA states, the blue section, dark contact/footer surfaces, and navy text on yellow.",
+    "Skip link and section targets accept programmatic focus; keyboard-focus styles are present; reduced motion is included.",
+    "WhatsApp, phone, Maps, and Instagram destinations match the supplied briefing; no unconfirmed prices, schedule, or testimonials appear.",
+    "JSON-LD and manifest parsed; local icon and SVG files exist and have expected formats and dimensions."
+  ],
+  "notes": [
+    "No local server or browser was started as requested. Rendered viewport, visual reflow, browser console, live link activation, keyboard-only runtime, and screen-reader behavior were not tested.",
+    "This is a static source review, not a full WCAG conformance audit; manual assistive-technology testing remains necessary before publication."
+  ]
+}

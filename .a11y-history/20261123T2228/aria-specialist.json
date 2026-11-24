@@ -1,0 +1,40 @@
+{
+  "skill": "aria-specialist",
+  "scope": [
+    "Clientes/Estação da Magia/BRIEFING.md",
+    "Clientes/Estação da Magia/PENDENTE.md",
+    "Clientes/Estação da Magia/ASSETS.md",
+    "Proposed page specification"
+  ],
+  "findings": [
+    {
+      "rule": "SKIP-LINK-TARGET",
+      "wcag": "2.4.1 A",
+      "severity": "serious",
+      "location": "index.html#main-content",
+      "summary": "The skip link will not work reliably unless the main landmark is a valid keyboard focus target.",
+      "fix": "Link the skip link to main id=\"main-content\" and set tabindex=\"-1\" on that main landmark.",
+      "evidence": "The skip link was proposed without a confirmed target implementation."
+    },
+    {
+      "rule": "IMAGE-TEXT-ALTERNATIVE",
+      "wcag": "1.1.1 A",
+      "severity": "serious",
+      "location": "index.html header logo",
+      "summary": "The informative logo needs a stable accessible name without duplicate naming.",
+      "fix": "Give the logo image concise alt text naming Estação da Magia Buffet; do not add a redundant aria-label.",
+      "evidence": "The logo is a meaningful brand image and its link treatment was not specified."
+    }
+  ],
+  "passed": [
+    "Native header, nav, main, section and footer semantics require no redundant landmark ARIA.",
+    "No menu toggle, dialog, carousel or dynamic content is planned.",
+    "Native links and buttons require no redundant role attributes.",
+    "Decorative inline SVG can be hidden from assistive technology.",
+    "No form fields are planned."
+  ],
+  "notes": [
+    "Use one h1, ordered h2 section headings and valid IDs for in-page links.",
+    "Runtime verification remains necessary after implementation."
+  ]
+}
